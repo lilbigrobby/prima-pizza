@@ -1,26 +1,29 @@
 @import "tailwindcss";
 
-:root {
-  --background: #ffffff;
-  --foreground: #171717;
+@theme {
+  --color-prima-dark: #1a0a00;
+  --color-prima-dark-2: #2a1200;
+  --color-prima-dark-3: #3d1a00;
+  --color-prima-red: #C8102E;
+  --color-prima-red-hover: #a50d25;
+  --color-prima-cream: #FFF8F0;
+  --color-prima-cream-muted: #e8ddd3;
+  --color-prima-gold: #D4A017;
+
+  --font-playfair: var(--font-playfair-display);
+  --font-inter: var(--font-inter);
 }
 
-@theme inline {
-  --color-background: var(--background);
-  --color-foreground: var(--foreground);
-  --font-sans: var(--font-geist-sans);
-  --font-mono: var(--font-geist-mono);
-}
-
-@media (prefers-color-scheme: dark) {
-  :root {
-    --background: #0a0a0a;
-    --foreground: #ededed;
-  }
+html {
+  scroll-behavior: smooth;
 }
 
 body {
-  background: var(--background);
-  color: var(--foreground);
-  font-family: Arial, Helvetica, sans-serif;
+  background-color: #1a0a00;
+  color: #FFF8F0;
+  font-family: var(--font-inter), system-ui, sans-serif;
+}
+
+.font-playfair {
+  font-family: var(--font-playfair-display), Georgia, serif;
 }
