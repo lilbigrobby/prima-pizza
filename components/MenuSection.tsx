@@ -96,7 +96,7 @@ export default function MenuSection() {
 
         {/* Order CTA */}
         <div className="mt-14 text-center">
-          <p className="text-[#e8ddd3] mb-4">Ready to order? We deliver to Colts Neck and surrounding areas.</p>
+          <p className="text-[#e8ddd3] mb-4">For the fastest service, we recommend calling us directly — but online ordering works too!</p>
           <a
             href="https://slicelife.com/restaurants/nj/colts-neck/07722/la-famiglia-prima/menu"
             target="_blank"

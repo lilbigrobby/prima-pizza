@@ -1,9 +1,9 @@
 import { MapPin, Phone, Clock, ExternalLink } from "lucide-react";
 
 const hours = [
-  { day: "Monday – Thursday", time: "11:00 AM – 9:30 PM" },
-  { day: "Friday – Saturday", time: "11:00 AM – 10:30 PM" },
-  { day: "Sunday", time: "11:00 AM – 9:30 PM" },
+  { day: "Monday – Thursday", time: "11:00 AM – 8:00 PM" },
+  { day: "Friday", time: "11:00 AM – 9:00 PM" },
+  { day: "Saturday – Sunday", time: "11:00 AM – 8:00 PM" },
 ];
 
 export default function MapSection() {
